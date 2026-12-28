@@ -1,4 +1,3 @@
-# Inventory_Managment_sys
 # Shop Inventory Management API
 
 A simple inventory management project built using Python and FastAPI.
